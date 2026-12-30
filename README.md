@@ -1,8 +1,10 @@
-# Learning Courses Platform
+# Learning Courses Platform (MasterClass)
 
-A full-stack online learning platform featuring **Stripe** checkout, real-time **Convex** data, **Clerk** authentication, **Resend** transactional emails, and **Upstash Redis** rate limiting.
+A full-stack project-based online learning marketplace featuring **Stripe** checkout & Pro plans, real-time **Convex** data, **Clerk** authentication, **Resend** transactional emails, and **Upstash Redis** rate limiting.
 
-![Platform Preview](./screenshot-for-readme.png)
+**Live Demo:** [learning-courses-site-r1o4.vercel.app](https://learning-courses-site-r1o4.vercel.app)
+
+![MasterClass Live Preview](./docs/preview.png)
 
 ## Key Features
 
